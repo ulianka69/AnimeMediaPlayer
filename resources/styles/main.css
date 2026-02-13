@@ -1,0 +1,178 @@
+/* Основные стили приложения */
+* {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Фон приложения */
+.root-panel {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+/* Карточки аниме */
+.anime-card {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #ff4081;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.anime-card:hover {
+    background: rgba(255, 64, 129, 0.2);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border-color: #7c4dff;
+}
+
+.anime-card-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.anime-card-genre {
+    font-size: 12px;
+    color: #b0b0d0;
+    text-align: center;
+}
+
+/* Кнопки */
+.anime-button {
+    background: linear-gradient(45deg, #ff4081, #7c4dff);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.anime-button:hover {
+    background: linear-gradient(45deg, #7c4dff, #ff4081);
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 64, 129, 0.4);
+}
+
+.anime-button:active {
+    transform: scale(0.95);
+}
+
+/* Вкладки */
+.custom-tabbed-pane {
+    background: transparent;
+}
+
+.custom-tabbed-pane .tab-header-area {
+    background: rgba(0, 0, 0, 0.3);
+    border-bottom: 2px solid #ff4081;
+}
+
+.custom-tabbed-pane .tab {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px 10px 0 0;
+    margin-right: 5px;
+}
+
+.custom-tabbed-pane .tab:selected {
+    background: linear-gradient(to bottom, #ff4081, #7c4dff);
+    color: white;
+}
+
+/* Таблицы */
+.anime-table {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 64, 129, 0.3);
+}
+
+.anime-table .table-header {
+    background: linear-gradient(to right, #ff4081, #7c4dff);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.anime-table .table-cell {
+    color: white;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.anime-table .table-row:selected {
+    background: rgba(255, 64, 129, 0.2);
+}
+
+/* Текстовые поля */
+.anime-textfield {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #7c4dff;
+    border-radius: 10px;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.anime-textfield:focused {
+    border-color: #ff4081;
+    box-shadow: 0 0 10px rgba(255, 64, 129, 0.5);
+}
+
+/* Комбобоксы */
+.anime-combobox {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #7c4dff;
+    border-radius: 10px;
+    color: white;
+    padding: 8px;
+}
+
+/* Панели */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease;
+}
+
+.pulse-effect {
+    animation: pulse 2s infinite;
+}
+
+/* Прогресс-бар */
+.anime-progress {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    border: none;
+}
+
+.anime-progress .bar {
+    background: linear-gradient(to right, #ff4081, #7c4dff);
+    border-radius: 10px;
+}

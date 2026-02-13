@@ -1,0 +1,27 @@
+# Compiled files
+*.class
+out/
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific
+app_data/
+*.log
+*.tmp
+
+# JAR files
+lib/*.jar
+!lib/README.txt
